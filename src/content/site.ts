@@ -46,9 +46,8 @@ export const contact = {
   addressLine: 'Behind Mountain View Mall, Waiyaki Way, Nairobi',
   hours: 'Every day, 06:00 to midnight',
   channels: [
-    { name: 'Arena bookings', value: '0798 258 950', href: 'tel:+254798258950' },
-    { name: 'Arena bookings, second line', value: '0783 209 442', href: 'tel:+254783209442' },
-    { name: 'Academy & programmes', value: '0783 209 442', href: 'tel:+254783209442' },
+    { name: 'Arena & Academy', value: '0798 258 950', href: 'tel:+254798258950' },
+    { name: 'Arena & Academy, second line', value: '0783 209 442', href: 'tel:+254783209442' },
     {
       name: 'Email',
       value: 'mtviewsportsarena@gmail.com',
