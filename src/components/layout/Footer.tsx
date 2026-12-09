@@ -30,11 +30,9 @@ export default function Footer() {
           </div>
 
           <div className="flex flex-col">
-            <h2 className="label text-base tracking-[0.14em] text-white">Arena bookings</h2>
+            <h2 className="label text-base tracking-[0.14em] text-white">Arena &amp; Academy</h2>
             <a href={contact.bookingsPhoneHref} className={linkClass}>{contact.bookingsPhone}</a>
             <a href={contact.secondPhoneHref} className={linkClass}>{contact.secondPhone}</a>
-            <h2 className="label mt-4 text-base tracking-[0.14em] text-white">Academy</h2>
-            <a href={contact.academyPhoneHref} className={linkClass}>{contact.academyPhone}</a>
             <a href={`mailto:${contact.email}`} className={`${linkClass} break-all`}>{contact.email}</a>
           </div>
 
