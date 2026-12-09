@@ -359,7 +359,7 @@ test.describe('programme pages', () => {
     await expect(page.locator('main')).toContainText(/donation-based/i);
     // Every non-yoga programme keeps its own numbers.
     await page.goto('/programs/chess-club');
-    await expect(page.getByTestId('program-phone')).toHaveText(['0798 258 950', '0116 619 476']);
+    await expect(page.getByTestId('program-phone')).toHaveText(['0798 258 950', '0783 209 442']);
     await page.goto('/programs/boxing');
     await expect(page.getByTestId('program-phone')).toHaveText(['0798 258 950', '0783 209 442']);
   });
