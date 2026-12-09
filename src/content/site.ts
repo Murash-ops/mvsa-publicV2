@@ -39,16 +39,16 @@ export const contact = {
   secondPhone: '0783 209 442',
   secondPhoneHref: 'tel:+254783209442',
   /** The academy line, also on WhatsApp. */
-  academyWhatsappNumber: '254116619476',
-  academyPhone: '0116 619 476',
-  academyPhoneHref: 'tel:+254116619476',
+  academyWhatsappNumber: '254783209442',
+  academyPhone: '0783 209 442',
+  academyPhoneHref: 'tel:+254783209442',
   email: 'mtviewsportsarena@gmail.com',
   addressLine: 'Behind Mountain View Mall, Waiyaki Way, Nairobi',
   hours: 'Every day, 06:00 to midnight',
   channels: [
     { name: 'Arena bookings', value: '0798 258 950', href: 'tel:+254798258950' },
     { name: 'Arena bookings, second line', value: '0783 209 442', href: 'tel:+254783209442' },
-    { name: 'Academy & programmes', value: '0116 619 476', href: 'tel:+254116619476' },
+    { name: 'Academy & programmes', value: '0783 209 442', href: 'tel:+254783209442' },
     {
       name: 'Email',
       value: 'mtviewsportsarena@gmail.com',
