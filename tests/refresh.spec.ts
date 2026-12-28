@@ -386,9 +386,9 @@ test.describe('programme pages', () => {
     expect(await page.evaluate(() => navigator.clipboard.readText())).toBe('https://www.mvsa.co.ke/programs/chess-club');
   });
 
-  test('the Football Academy also offers the online form', async ({ page }) => {
+  test('the Football Academy offers the 2027 registration form', async ({ page }) => {
     await page.goto('/programs/football-academy');
-    await expect(page.getByTestId('register-online')).toHaveAttribute('href', 'https://forms.gle/GpmVs2tDkw2MLuDD7');
+    await expect(page.getByTestId('register-online')).toHaveAttribute('href', 'https://forms.gle/xydaKNmCvDX8iiLK9');
   });
 
   test('no Academy or chess page shows a fee, a Till number or payment instructions', async ({ page }) => {
