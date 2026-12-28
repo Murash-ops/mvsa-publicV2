@@ -83,7 +83,7 @@ export interface ProgramStory {
 
 const registerMessage = (name: string) => `Hi MVSA, I'd like to register for ${name}`;
 
-export const ACADEMY_FORM_URL = 'https://forms.gle/GpmVs2tDkw2MLuDD7';
+export const ACADEMY_FORM_URL = 'https://forms.gle/xydaKNmCvDX8iiLK9';
 
 export const stories: ProgramStory[] = [
   {
